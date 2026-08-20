@@ -17,7 +17,7 @@ An AutoHotkey script with a collection of quality-of-life tweaks for the game [L
 Windows-only, sorry!
 
 1. Download AutoHotkey from https://www.autohotkey.com/ and install it
-2. Save this file anywhere with the extension .ahk, then double-click it
+2. Save [ledgerbound-copay.ahk](https://github.com/dphilipson/ledgerbound-copay/blob/main/ledgerbound-copay.ahk) anywhere with an .ahk extension, then double-click it.
 3. When you're done, close it from the AutoHotkey icon that appeared in your system tray (lower-right icons)
 
 ## Q&A
