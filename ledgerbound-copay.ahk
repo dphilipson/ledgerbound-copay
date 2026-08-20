@@ -95,6 +95,9 @@ PassThrough(key) {
 }
 
 SelectOption(n) {
+    ; Dialogue options appear at different locations depending on how many there
+    ; are, so detect which layout is present before clicking.
+
     parchment := 0xE8D6A0
     keys := ["1", "2", "3"]
 
