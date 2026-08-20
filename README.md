@@ -26,6 +26,8 @@ Windows-only, sorry!
 
 Currently to, for example, heal an ally, you need to click next to them, then click the heal button on the radial menu, then click confirm in the lower-right. Now you can instead click next to them, then press E to choose heal, then press spacebar to confirm, doing the same action with one click and no hand movement. Really nice when you're doing many actions in a row!
 
+Also you can navigate dialogues with one hand, which could be helpful to some players.
+
 ### How can I remember the hotkeys?
 
 The hotkeys correspond to the layout on the radial menu. Or if you prefer words, think Q for ac(q)uise to avoid conflict and not make a fuss (move), W to (w)hale on enemies, and E to h(e)al. Or you can just edit the script if you prefer to do like mo(v)e, (a)ttack, h(e)al or something.
